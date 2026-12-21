@@ -1,0 +1,6 @@
+{
+  "name": "StockMate",
+  "description": "Multi-business inventory and sales management platform for provision stores, mini-marts, and retail shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
